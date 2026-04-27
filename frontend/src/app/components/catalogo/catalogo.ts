@@ -5,12 +5,11 @@ import { ProductsService } from '../../services/producto.service';
 import { ProductCardComponent } from '../product-card/product-card';
 import { Carrito } from '../carrito/carrito';
 import { CarritoService } from '../../services/carrito.service';
-import { Navbar } from '../navbar/navbar';
 
 @Component({
   selector: 'app-catalogo',
   standalone: true,
-  imports: [ProductCardComponent, Navbar],
+  imports: [ProductCardComponent],
   templateUrl: './catalogo.html',
   styleUrls: ['./catalogo.css'],
 })
