@@ -1,0 +1,94 @@
+.cart {
+  margin-top: 30px;
+}
+
+.title {
+  margin: 0 0 10px;
+  font-size: 30px;
+  color: #e2e8f0;
+}
+
+.empty {
+  margin: 0;
+  color: #94a3b8;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #1d6b63;
+  border-radius: 10px;
+  padding: 10px;
+  background-color: #0d3d39;
+}
+
+.line {
+  font-size: 18px;
+  color: #e2e8f0;
+}
+
+.total {
+  margin-top: 12px;
+  font-weight: 700;
+  font-size: 20px;
+  color: #f0fdfa;
+}
+
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition-duration: 0.3s;
+}
+
+.btn.danger {
+  background: #dc2626;
+  color: #fff;
+}
+.btn.danger:hover {
+  background-color: #991b1b;
+}
+
+.btn.purple {
+  background: #d97706;
+  color: #fff;
+}
+.btn.purple:hover {
+  background-color: #92400e;
+}
+
+.btn.green {
+  background: #059669;
+  color: #fff;
+}
+.btn.green:hover {
+  background-color: #065f46;
+}
+
+.btn:not(.danger):not(.purple):not(.green) {
+  background: #1e5c55;
+  color: #e2e8f0;
+}
+.btn:not(.danger):not(.purple):not(.green):hover {
+  background-color: #2d7a71;
+}

@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<recibo>
+  <producto>
+    <id>3</id>
+    <nombre>Juego de destornilladores</nombre>
+    <precio>350</precio>
+    <descripcion>Set de 7 destornilladores de acero inoxidable</descripcion>
+  </producto>
+  <producto>
+    <id>3</id>
+    <nombre>Juego de destornilladores</nombre>
+    <precio>350</precio>
+    <descripcion>Set de 7 destornilladores de acero inoxidable</descripcion>
+  </producto>
+  <producto>
+    <id>3</id>
+    <nombre>Juego de destornilladores</nombre>
+    <precio>350</precio>
+    <descripcion>Set de 7 destornilladores de acero inoxidable</descripcion>
+  </producto>
+  <producto>
+    <id>3</id>
+    <nombre>Juego de destornilladores</nombre>
+    <precio>350</precio>
+    <descripcion>Set de 7 destornilladores de acero inoxidable</descripcion>
+  </producto>
+  <producto>
+    <id>3</id>
+    <nombre>Juego de destornilladores</nombre>
+    <precio>350</precio>
+    <descripcion>Set de 7 destornilladores de acero inoxidable</descripcion>
+  </producto>
+  <producto>
+    <id>4</id>
+    <nombre>Cinta métrica</nombre>
+    <precio>120</precio>
+    <descripcion>Cinta métrica de 10 metros con carcasa de plástico</descripcion>
+  </producto>
+  <producto>
+    <id>2</id>
+    <nombre>Taladro</nombre>
+    <precio>1800</precio>
+    <descripcion>Taladro eléctrico de pila con accesorios</descripcion>
+  </producto>
+  <producto>
+    <id>2</id>
+    <nombre>Taladro</nombre>
+    <precio>1800</precio>
+    <descripcion>Taladro eléctrico de pila con accesorios</descripcion>
+  </producto>
+  <producto>
+    <id>2</id>
+    <nombre>Taladro</nombre>
+    <precio>1800</precio>
+    <descripcion>Taladro eléctrico de pila con accesorios</descripcion>
+  </producto>
+  <total>7270</total>
+</recibo>

@@ -1,0 +1,26 @@
+<h2 class="title">Checkout</h2>
+
+@if (carrito().length === 0 && !pagoExitoso) {
+  <p class="empty">Tu carrito está vacío.</p>
+  <a routerLink="/catalogo" class="link">Ir al catálogo</a>
+} @else {
+  <div class="resumen">
+    <h3 class="subtitle">Resumen del pedido</h3>
+
+    @for (producto of carrito(); track producto.id) {
+      <p class="item-line">
+        {{ producto.name }} — {{ producto.price | currency:'MXN' }}
+      </p>
+    }
+
+    <hr class="divider">
+    <p class="total"><strong>Total: {{ total() | currency:'MXN' }}</strong></p>
+
+    <div #paypalButtonContainer class="paypal-container"></div>
+
+    @if (mensaje) {
+      <p [class]="pagoExitoso ? 'msg success' : 'msg error'">{{ mensaje }}</p>
+    }
+  </div>
+  <a routerLink="/carrito" class="link back">← Volver al carrito</a>
+}

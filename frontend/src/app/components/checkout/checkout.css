@@ -1,0 +1,80 @@
+.title {
+  font-size: 28px;
+  color: #e2e8f0;
+  margin: 24px 0 16px;
+}
+
+.subtitle {
+  font-size: 17px;
+  color: #94d5c8;
+  margin: 0 0 12px;
+}
+
+.resumen {
+  border: 1px solid #1d6b63;
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 580px;
+  background-color: #0d3d39;
+}
+
+.item-line {
+  color: #e2e8f0;
+  margin: 6px 0;
+  font-size: 15px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #1d6b63;
+  margin: 14px 0;
+}
+
+.total {
+  color: #f0fdfa;
+  font-size: 18px;
+  margin: 0 0 16px;
+}
+
+.paypal-container {
+  margin-top: 12px;
+}
+
+.msg {
+  margin-top: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 14px;
+  border-radius: 8px;
+}
+
+.msg.success {
+  background-color: #064e3b;
+  color: #6ee7b7;
+}
+
+.msg.error {
+  background-color: #450a0a;
+  color: #fca5a5;
+}
+
+.empty {
+  color: #94a3b8;
+  margin-bottom: 12px;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 14px;
+  color: #5eead4;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.back {
+  margin-top: 16px;
+}

@@ -1,0 +1,27 @@
+.info {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #0f766e, #1d4ed8);
+  color: #f0fdfa;
+  margin-top: 50px;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.info h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+  color: #f0fdfa;
+}
+
+.info p {
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #ccfbf1;
+}
+
+li {
+  list-style: none;
+  font-size: 25px;
+  color: #e2e8f0;
+}
